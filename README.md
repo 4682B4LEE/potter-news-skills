@@ -2,6 +2,8 @@
 
 基于哈利波特《预言家日报》风格的 H5 报纸页面，自动收集竞品资讯并排版输出。
 
+<img width="600" height="626" alt="2026-06-0513 25 41-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/2ee8af35-60c1-4d52-8c99-5a193e97c59b" />
+
 ## 项目结构
 
 ```
